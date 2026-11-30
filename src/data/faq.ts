@@ -15,7 +15,7 @@ export const faqItems: FaqItem[] = [
     number: "02",
     question: "Como funciona o formato do curso?",
     answer:
-      "400 horas de formação: 75% em conteúdo online, no seu ritmo, e 25% em encontros presenciais em São Paulo, com aprofundamento dos conteúdos e interação direta com o corpo docente.",
+      "360 horas de formação: 75% em conteúdo online, no seu ritmo, e 25% em encontros presenciais em São Paulo, com aprofundamento dos conteúdos e interação direta com o corpo docente.",
   },
   {
     number: "03",
@@ -27,7 +27,7 @@ export const faqItems: FaqItem[] = [
     number: "04",
     question: "Quais áreas a matriz curricular cobre?",
     answer:
-      "10 áreas: Emagrecimento e Obesidade, Terapias de Reposição Hormonal, Terapias Nutricionais Injetáveis, Lipedema, Transtornos Sexuais Masculinos e Femininos, Estética Íntima Masculina e Feminina, Modelo de Negócio e Vendas, Gestão para Clínicas, e Segurança/Ética/Regulação — 400 horas no total.",
+      "10 módulos e 360 horas no total, entre eles: Emagrecimento e Obesidade, Reposição Hormonal, Terapias Injetáveis, Lipedema, Saúde Sexual, Estética Íntima, Modelo de Negócio, Gestão para Clínicas e Evidência & Segurança.",
   },
   {
     number: "05",

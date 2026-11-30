@@ -42,6 +42,6 @@ export const curriculumMore = {
   title: "E muito mais",
   summary:
     "Lipedema, saúde sexual, estética íntima, evidência e segurança (ética, regulação e uso off-label) e gestão, posicionamento e modelos de negócio para clínicas.",
-  bigNumber: "400h",
+  bigNumber: "360h",
   bigNumberLabel: "de formação multidimensional",
 };

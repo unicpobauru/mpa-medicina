@@ -71,7 +71,7 @@ export function Hero() {
             <p className="max-w-[560px] text-[16px] leading-relaxed text-white/75 sm:text-lg">
               Pós-Graduação em Medicina Metabólica e Longevidade
               <br />
-              400 horas de formação multidimensional.
+              360 horas de formação multidimensional.
             </p>
 
             <div className="flex items-center gap-2.5 rounded-full border border-white/15 bg-white/[0.07] py-1.5 pl-1.5 pr-4 backdrop-blur-sm [text-shadow:none]">

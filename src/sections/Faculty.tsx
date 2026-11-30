@@ -14,7 +14,7 @@ export function Faculty() {
           align="center"
           eyebrow="MPA · Corpo docente"
           title="Quem forma você"
-          description="8 referências nacionais, cada um à frente de uma subespecialidade exclusiva da matriz curricular."
+          description="4 referências nacionais, cada um à frente de uma subespecialidade exclusiva da matriz curricular."
           className="max-w-[640px]"
         />
 

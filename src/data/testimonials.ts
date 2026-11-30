@@ -21,12 +21,12 @@ export const testimonials: Testimonial[] = [
     instagram: "https://www.instagram.com/drglaucomelo/",
   },
   {
-    name: "Dra. Manuela Satake",
-    role: "Professora · Terapias Nutricionais Injetáveis",
+    name: "Dra. Beatriz Tupinambá",
+    role: "Professora · Ginecologia Regenerativa",
     quote:
-      "O mercado pede médicos que saibam ir além da consulta padrão. No MPA você sai com o **protocolo na mão** — prescrição e segurança — pronto para aplicar na segunda-feira.",
-    image: "images/esp-manuela-satake.jpg",
-    instagram: "https://www.instagram.com/dra_manuelasatake/",
+      "Longevidade e saúde hormonal pedem um olhar **integrado e baseado em ciência**. No MPA o médico aprende a unir os dois para cuidar melhor — e se posicionar com autoridade.",
+    image: "images/esp-beatriz-tupinamba.jpg",
+    instagram: "https://www.instagram.com/drabeatriztupinamba/",
   },
   {
     name: "Dr. Maurício Mosna",
