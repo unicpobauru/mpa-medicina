@@ -63,9 +63,9 @@ npm run preview    # serve o build de produção localmente
   escritas por nós — não são depoimentos de alunos (a 1ª turma ainda não se formou).
 - **Seções ocultadas a pedido do cliente**: `Facility` (infraestrutura) e a linha do tempo de
   `About` — os componentes/dados continuam no repositório; ver comentários em `App.tsx`.
-- **Datas da turma**: já preenchidas com as datas reais do PPT em `src/data/cohorts.ts`
-  (início 06/02/2027 + 4 encontros presenciais) e citadas na FAQ. Confirmar com o cliente antes
-  de publicar.
+- **Datas da turma**: início em 06/02/2027 (`src/data/cohorts.ts`). Por decisão do cliente, são
+  **2 encontros presenciais** em São Paulo e as **datas deles ainda não foram definidas** — por
+  isso não aparecem no site (nem na FAQ). Quando forem definidas, é só reincluí-las.
 - **Preço**: por decisão do cliente, o investimento (18x R$4.997 / oferta fundador R$2.998 +
   matrícula R$997, conforme o PPT) **não** é exibido na página — fluxo 100% "preencha o formulário".
 - **CRM/RQE dos professores**: atualizados conforme o PPT (slides 15–18). Alguns números
