@@ -94,6 +94,20 @@ export function Modules() {
             </div>
           </div>
         </Reveal>
+
+        <Reveal delay={260}>
+          <div className="mx-auto mt-10 flex max-w-[640px] flex-col items-center gap-3 text-center">
+            <p className="flex flex-wrap items-center justify-center gap-x-2 gap-y-1 font-mono text-[11.5px] font-semibold uppercase tracking-[0.12em] text-gold-600">
+              {curriculumMore.formula.map((item, i) => (
+                <span key={item} className="flex items-center gap-2">
+                  {i > 0 && <span aria-hidden>+</span>}
+                  {item}
+                </span>
+              ))}
+            </p>
+            <p className="text-[15px] font-semibold leading-relaxed text-ink">{curriculumMore.closing}</p>
+          </div>
+        </Reveal>
       </Container>
     </section>
   );

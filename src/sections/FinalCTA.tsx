@@ -26,8 +26,8 @@ export function FinalCTA() {
             </h2>
           </Reveal>
           <Reveal delay={100}>
-            <p className="max-w-[560px] text-[15px] leading-relaxed text-white/65 sm:text-base">
-              Vagas limitadas por turma — preencha o formulário e garanta a sua.
+            <p className="max-w-[640px] text-[15px] leading-relaxed text-white/65 sm:text-base">
+              360 horas de formação construídas por quem já está na fronteira da medicina do emagrecimento, hormônios, longevidade e estética. Matricule-se e posicione-se entre os profissionais que irão liderar o futuro da medicina — vagas limitadas por turma.
             </p>
           </Reveal>
 

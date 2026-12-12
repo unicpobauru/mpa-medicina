@@ -40,7 +40,7 @@ export function Methodology() {
             <Reveal delay={140}>
               <p className="max-w-[540px] text-[15px] leading-relaxed text-ink/65 sm:text-base">
                 {renderBold(
-                  "O objetivo é identificar **sinais, fatores de risco e desequilíbrios** antes que evoluam para doenças, possibilitando intervenções precoces, personalizadas e integradas — com **avaliação ampla do paciente** e reconhecimento antecipado de riscos."
+                  "O objetivo é identificar **sinais, fatores de risco e desequilíbrios** antes que evoluam para doenças, possibilitando intervenções precoces, personalizadas e integradas — com **avaliação ampla do paciente**, reconhecimento precoce de riscos e promoção de hábitos e estratégias de acompanhamento contínuo, para mais saúde, autonomia e qualidade de vida ao longo dos anos."
                 )}
               </p>
             </Reveal>

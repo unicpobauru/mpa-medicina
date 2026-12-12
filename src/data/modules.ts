@@ -43,5 +43,8 @@ export const curriculumMore = {
   summary:
     "Lipedema, saúde sexual, estética íntima, evidência e segurança (ética, regulação e uso off-label) e gestão, posicionamento e modelos de negócio para clínicas.",
   bigNumber: "360h",
-  bigNumberLabel: "de formação multidimensional",
+  bigNumberLabel: "de imersão",
+  closing:
+    "Você não termina a pós apenas com mais conhecimento. Termina sabendo como transformar conhecimento em prática.",
+  formula: ["Clínica", "Terapêutica", "Procedimentos", "Gestão", "Negócio"],
 };

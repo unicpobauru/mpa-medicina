@@ -42,7 +42,7 @@ export function CoordinatorVideo() {
                 Invasiva pelo Hospital Sírio-Libanês, em Longevidade Saudável e em Obesidade e
                 Emagrecimento pelo Hospital Albert Einstein. Criador da técnica Men's Filler de
                 preenchimento peniano. Fundador e CEO da Doc10X — Mentoria de Alta Performance
-                para Médicos.
+                para Médicos. Sócio da MLS — Mentoring League Society.
               </p>
               <p className="text-[12px] text-white/45">CRM 121235 · RQE 40355</p>
 
