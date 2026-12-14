@@ -69,7 +69,7 @@ export function Hero() {
               Posicione-se como o médico de referência que seus pacientes já estão procurando.
             </h1>
             <p className="max-w-[560px] text-[16px] leading-relaxed text-white/75 sm:text-lg">
-              Pós-Graduação em Medicina Metabólica e Longevidade
+              Pós-Graduação MPA
               <br />
               360 horas de formação multidimensional.
             </p>

@@ -13,7 +13,7 @@ export const faqItems: FaqItem[] = [
   },
   {
     number: "02",
-    question: "O que é a Medicina Metabólica e a Longevidade?",
+    question: "O que significa passar do tratamento reativo à prevenção ativa?",
     answer:
       "É o olhar clínico que vai do tratamento reativo à prevenção ativa: identificar sinais, fatores de risco e desequilíbrios antes que evoluam para doenças, com avaliação ampla do paciente, reconhecimento precoce de riscos e acompanhamento contínuo — para mais saúde, autonomia e qualidade de vida ao longo dos anos.",
   },
@@ -21,7 +21,7 @@ export const faqItems: FaqItem[] = [
     number: "03",
     question: "Como funciona o formato do curso?",
     answer:
-      "360 horas de formação: 75% em conteúdo online, no seu ritmo, e 25% em encontros presenciais em São Paulo, com aprofundamento dos conteúdos e interação direta com o corpo docente.",
+      "360 horas de formação, com 2 encontros presenciais em São Paulo para aprofundamento dos conteúdos e interação direta com o corpo docente.",
   },
   {
     number: "04",
@@ -57,7 +57,7 @@ export const faqItems: FaqItem[] = [
     number: "09",
     question: "O curso também ensina gestão e posicionamento, não só clínica?",
     answer:
-      "Sim — são 50 horas dedicadas exclusivamente a Gestão, Posicionamento e Modelos de Negócio para clínicas: precificação, recorrência, comunicação ética e experiência premium do paciente.",
+      "Sim — há uma frente dedicada exclusivamente a Gestão, Posicionamento e Modelos de Negócio para clínicas: precificação, recorrência, comunicação ética e experiência premium do paciente.",
   },
   {
     number: "10",

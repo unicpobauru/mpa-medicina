@@ -27,15 +27,13 @@ export const curriculumTopics: CurriculumTopic[] = [
 export const gestaoClinica = {
   title: "Gestão, posicionamento e modelos de negócio para clínicas",
   intro:
-    "Ser um excelente médico é apenas parte do sucesso. São 50 horas para transformar conhecimento médico em um negócio mais estratégico e sustentável.",
+    "Ser um excelente médico é apenas parte do sucesso. Aqui você transforma conhecimento médico em um negócio mais estratégico e sustentável.",
   pillars: [
     "Vender melhor — comunicar valor e aumentar a conversão.",
     "Fidelizar mais — experiência, recorrência e indicação.",
     "Posicionar-se no mercado — autoridade e percepção de valor.",
     "Gerir com indicadores — KPIs, rentabilidade e ticket médio.",
   ],
-  bigNumber: "50h",
-  bigNumberLabel: "clínica como negócio",
 };
 
 export const curriculumMore = {

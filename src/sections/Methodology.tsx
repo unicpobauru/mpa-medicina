@@ -12,7 +12,7 @@ export function Methodology() {
           <Reveal className="order-2 lg:order-1">
             <img
               src="images/metodologia-mpa.jpg"
-              alt="Medicina Metabólica e Longevidade — visão integrada do paciente"
+              alt="MPA — visão integrada do paciente"
               className="aspect-[4/5] w-full rounded-3xl object-cover"
             />
           </Reveal>

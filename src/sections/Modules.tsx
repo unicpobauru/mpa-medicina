@@ -54,14 +54,6 @@ export function Modules() {
                 ))}
               </ul>
             </div>
-            <div className="flex shrink-0 flex-col items-start sm:items-end">
-              <span className="text-4xl font-extrabold leading-none text-white sm:text-5xl">
-                {gestaoClinica.bigNumber}
-              </span>
-              <span className="mt-1 font-mono text-[12px] uppercase tracking-[0.08em] text-gold-200">
-                {gestaoClinica.bigNumberLabel}
-              </span>
-            </div>
           </div>
         </Reveal>
 

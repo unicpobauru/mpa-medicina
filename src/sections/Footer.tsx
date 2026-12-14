@@ -11,7 +11,7 @@ export function Footer() {
           <div className="flex flex-col gap-4">
             <img src="images/logo-mpa-white.png" alt="MPA — Medical Performance Academy" className="h-7 w-auto self-start" />
             <p className="max-w-[320px] text-[14px] leading-relaxed text-white/50">
-              Pós-Graduação em Medicina Metabólica e Longevidade — uma realização da FAINTER,
+              Pós-Graduação MPA — uma realização da FAINTER,
               instituição pertencente ao Grupo UniCPO.
             </p>
             <img src="images/logo-fainter.png" alt="FAINTER" className="mt-2 h-5 w-auto self-start opacity-70" />
@@ -55,7 +55,7 @@ export function Footer() {
 
         <div className="flex flex-col items-center justify-between gap-3 py-8 text-center text-[12px] text-white/35 sm:flex-row sm:text-left">
           <p>MPA · Medical Performance Academy — uma realização do Grupo UniCPO. Copyright {new Date().getFullYear()} — Todos os direitos reservados.</p>
-          <p>CNPJ: [CNPJ_MPA]</p>
+          <p className="whitespace-nowrap">CNPJ: 68.165.786/0001-30</p>
         </div>
       </Container>
     </footer>
