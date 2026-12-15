@@ -1,7 +1,7 @@
 # MPA — Medical Performance Academy
 
 Landing page em React + TypeScript + Tailwind CSS v4 para o **MPA — Medical Performance
-Academy**, Pós-Graduação em Medicina Metabólica e Longevidade, uma realização do **Grupo
+Academy**, Pós-Graduação MPA, uma realização do **Grupo
 UniCPO** (FAINTER + UniCPO). Estrutura, componentes e comportamento herdados do modelo já
 validado em `unicpo-miniimplantes` e `diplomado-alineadores`; conteúdo, imagens, paleta de
 cores e idioma (Português-BR) são específicos deste curso, extraídos do material comercial
@@ -37,7 +37,7 @@ npm run preview    # serve o build de produção localmente
   que ele não disse), essa seção virou um card com a foto e a bio real do Dr. Glauco Melo,
   extraída do material — nenhuma citação foi inventada.
 - **Currículo**: em vez de um punhado de módulos T/P, é a matriz curricular completa do PPT —
-  10 módulos, 360 horas (conforme o PDF oficial).
+  9 módulos, 360 horas (conforme o cliente).
 
 ## Assets reais já integrados (`public/images/`)
 
@@ -53,7 +53,7 @@ npm run preview    # serve o build de produção localmente
 
 ## O que falta completar antes de publicar
 
-- **Contato**: o site NÃO usa mais WhatsApp. Todos os CTAs (`src/lib/cta.ts` → `FORM_HREF`)
+- **Contato**: os CTAs da página não usam WhatsApp; há só um botão flutuante lateral com o WhatsApp do comercial (`src/lib/whatsapp.ts`, mensagem pronta). Todos os CTAs (`src/lib/cta.ts` → `FORM_HREF`)
   levam ao formulário de inscrição no topo da Hero (`id="formulario"`). O envio grava uma
   linha na Planilha Google via Apps Script (`src/lib/leadForm.ts` → `GOOGLE_SCRIPT_URL`).
   O payload manda os campos com nomes em PT e ES ao mesmo tempo — confirmar com o cliente

@@ -33,7 +33,7 @@ export const faqItems: FaqItem[] = [
     number: "05",
     question: "Quais áreas a matriz curricular cobre?",
     answer:
-      "10 módulos e 360 horas no total, entre eles: Emagrecimento e Obesidade, Reposição Hormonal, Terapias Injetáveis, Lipedema, Saúde Sexual, Estética Íntima, Modelo de Negócio, Gestão para Clínicas e Evidência & Segurança.",
+      "9 módulos e 360 horas no total, entre eles: Emagrecimento e Obesidade, Reposição Hormonal, Terapias Injetáveis, Lipedema, Saúde Sexual, Estética Íntima, Modelo de Negócio, Gestão para Clínicas e Evidência & Segurança.",
   },
   {
     number: "06",

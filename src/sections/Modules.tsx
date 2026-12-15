@@ -27,7 +27,7 @@ export function Modules() {
             <Reveal delay={120}>
               <p className="max-w-[480px] text-[15px] leading-relaxed text-ink/60">
                 Uma formação multidimensional para uma atuação médica mais completa. Alguns dos
-                temas que você domina ao longo dos 10 módulos:
+                temas que você domina ao longo dos 9 módulos:
               </p>
             </Reveal>
           </div>

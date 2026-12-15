@@ -19,6 +19,7 @@ import { Testimonials } from "./sections/Testimonials";
 import { FAQ } from "./sections/FAQ";
 import { FinalCTA } from "./sections/FinalCTA";
 import { Footer } from "./sections/Footer";
+import { WhatsAppButton } from "./components/ui/WhatsAppButton";
 
 function App() {
   return (
@@ -40,6 +41,7 @@ function App() {
         <FinalCTA />
       </main>
       <Footer />
+      <WhatsAppButton />
     </>
   );
 }

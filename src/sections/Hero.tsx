@@ -58,10 +58,7 @@ export function Hero() {
 
         <Container className="relative z-10 pb-32 pt-32 sm:pt-40 lg:pb-48 lg:pt-44">
           <div className="mx-auto flex max-w-[760px] flex-col items-center gap-6 text-center [text-shadow:0_1px_12px_rgba(5,11,22,0.5)]">
-            <span className="eyebrow text-white/80">
-              <span className="h-px w-6 bg-gold-400" aria-hidden />
-              Exclusivo para médicos
-            </span>
+            <span className="eyebrow blink text-[13px]! text-white/80 sm:text-[15px]!">Exclusivo para médicos</span>
             <h1
               className="text-balance font-extrabold leading-[1.08] tracking-[-0.02em] text-white"
               style={{ fontSize: "clamp(2.25rem, 1.6rem + 3vw, 3.75rem)" }}

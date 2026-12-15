@@ -4,7 +4,7 @@ export interface CurriculumTopic {
 }
 
 /** Seção "O que você vai aprender": 3 tópicos em destaque do currículo (PPT do MPA,
- *  slides 24–27) + o bloco "e muito mais". A matriz completa tem 10 módulos. */
+ *  slides 24–27) + o bloco "e muito mais". A matriz completa tem 9 módulos. */
 export const curriculumTopics: CurriculumTopic[] = [
   {
     title: "Emagrecimento e obesidade",
@@ -39,7 +39,7 @@ export const gestaoClinica = {
 export const curriculumMore = {
   title: "E muito mais",
   summary:
-    "Lipedema, saúde sexual, estética íntima, evidência e segurança (ética, regulação e uso off-label) e gestão, posicionamento e modelos de negócio para clínicas.",
+    "Lipedema, saúde feminina e masculina, estética íntima, evidência e segurança (ética, regulação e uso off-label) e gestão, posicionamento e modelos de negócio para clínicas.",
   bigNumber: "360h",
   bigNumberLabel: "de imersão",
   closing:
