@@ -47,7 +47,7 @@ export function Methodology() {
             <Reveal delay={200}>
               <p className="max-w-[540px] text-[15px] leading-relaxed text-ink/65 sm:text-base">
                 {renderBold(
-                  "A saúde do paciente vai além de uma única especialidade. Por isso, o MPA amplia o olhar clínico sobre os fatores que influenciam **o envelhecimento, o metabolismo e o desenvolvimento de doenças** — para médicos de diferentes especialidades que desejam integrar **prevenção, avaliação metabólica e estratégias de longevidade** à sua atuação."
+                  "A saúde do paciente vai além de uma única especialidade. Por isso, o MPA amplia o olhar clínico sobre os fatores que influenciam **o envelhecimento, o metabolismo e o desenvolvimento de doenças** — para médicos de diferentes especialidades que desejam integrar **medicina metabólica, longevidade, performance, saúde hormonal, sexualidade, procedimentos e gestão** à sua atuação."
                 )}
               </p>
             </Reveal>
