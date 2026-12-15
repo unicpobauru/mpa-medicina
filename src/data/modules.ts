@@ -39,7 +39,7 @@ export const gestaoClinica = {
 export const curriculumMore = {
   title: "E muito mais",
   summary:
-    "Lipedema, saúde feminina e masculina, estética íntima, evidência e segurança (ética, regulação e uso off-label) e gestão, posicionamento e modelos de negócio para clínicas.",
+    "Lipedema, saúde feminina e masculina, evidência e segurança (ética, regulação e uso off-label) e gestão, posicionamento e modelos de negócio para clínicas.",
   bigNumber: "360h",
   bigNumberLabel: "de imersão",
   closing:

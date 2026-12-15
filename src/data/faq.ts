@@ -9,7 +9,7 @@ export const faqItems: FaqItem[] = [
     number: "01",
     question: "Para quem é essa pós-graduação?",
     answer:
-      "Para médicos formados, de qualquer especialidade, que querem ampliar seu campo de atuação em Medicina Metabólica, Longevidade, Performance, Saúde Hormonal, Sexualidade, Procedimentos e Gestão e Modelos de Negócio. Não é necessária experiência prévia nesses temas.",
+      "Para médicos formados, de qualquer especialidade, e também para quem está no último ano ou no último semestre de Medicina, que querem ampliar seu campo de atuação em Medicina Metabólica, Longevidade, Performance, Saúde Hormonal, Sexualidade, Procedimentos e Gestão e Modelos de Negócio. Não é necessária experiência prévia nesses temas.",
   },
   {
     number: "02",
